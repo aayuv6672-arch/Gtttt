@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechAura - Find Best Mobiles & Laptops 2025</title>
+  <meta name="description" content="TechAura - Honest reviews, price comparisons, AI suggestions for mobiles and laptops. Check new launches, gaming reviews, camera, battery and best deals." />
+  <meta name="keywords" content="mobiles, laptops, reviews, compare, best price, gaming phone, student laptop, AI suggestions, TechAura" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <div class="logo">TechAura</div>
+      <nav class="nav">
+        <a href="#home">Home</a><a href="#mobiles">Mobiles</a><a href="#laptops">Laptops</a><a href="#compare">Compare</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <h1>TechAura - Your Smart Tech Guide</h1>
+      <p>Latest mobiles & laptops, honest reviews, AI-powered suggestions, and price comparisons in one place.</p>
+      <div class="search">
+        <input id="q" placeholder="Search mobiles, laptops..." />
+        <button onclick="doSuggest()">Suggest</button>
+      </div>
+    </main>
+
+    <section id="mobiles" class="cards container">
+      <h2>Latest Mobiles</h2>
+      <div id="mobile-grid" class="grid"></div>
+    </section>
+
+    <section id="laptops" class="cards container">
+      <h2>Latest Laptops</h2>
+      <div id="laptop-grid" class="grid"></div>
+    </section>
+
+    <section id="compare" class="container">
+      <h2>Compare Devices</h2>
+      <input id="c1" placeholder="Model 1" /><input id="c2" placeholder="Model 2" />
+      <button onclick="compare()">Compare</button>
+      <div id="compare-result"></div>
+    </section>
+
+    <section id="about" class="container">
+      <h2>About TechAura</h2>
+      <p>TechAura provides unbiased, AI-powered tech guidance. Check new mobile and laptop launches, compare specs, read reviews, and find best deals.</p>
+    </section>
+
+    <footer class="footer">
+      TechAura © 2025 — Honest tech guidance for mobiles & laptops.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
