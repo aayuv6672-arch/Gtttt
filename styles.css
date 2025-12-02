@@ -1,0 +1,16 @@
+:root{--pink:#ffd6e0;--choco:#6b3e26;--white:#ffffff;--muted:#6b6b6b}
+body{font-family:Inter,Arial,sans-serif;background:var(--pink);margin:0;color:#111}
+.page{max-width:1100px;margin:20px auto;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center;background:var(--white);padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.logo{font-weight:700;color:var(--choco);font-size:22px}
+.nav a{margin-left:12px;color:var(--choco);text-decoration:none;font-weight:600}
+.hero{background:var(--white);margin-top:16px;padding:28px;border-radius:12px;text-align:center}
+.hero h1{color:var(--choco);font-size:28px;margin:0 0 8px}
+.search{margin-top:12px}
+.search input{padding:12px 14px;width:65%;border-radius:10px;border:1px solid #eee}
+.search button{padding:12px 16px;border-radius:10px;background:var(--choco);color:var(--white);border:none;margin-left:8px}
+.container{margin-top:18px;background:var(--white);padding:16px;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.card{background:#fff;border-radius:10px;padding:12px;border:1px solid #f0f0f0;box-shadow:0 4px 8px rgba(0,0,0,0.03)}
+.card h3{margin:0;color:var(--choco)}
+.footer{margin-top:20px;text-align:center;color:var(--muted);padding:14px}
